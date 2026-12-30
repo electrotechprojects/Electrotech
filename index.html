@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ElectroTech</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2>ElectroTech</h2>
+<button id="menuBtn" onclick="toggleMenu()">
+        ☰
+</button>
+        
+<nav id="navMenu">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#projects" onclick="closeMenu()">Projects</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+</nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="home">
+      <p id="message">
+    Welcome to electrotech
+</p>
+
+<button class="project-button"
+  onclick="changeMessage()">
+    Discover Technology
+</button>
+        <h1>Explore The World
+            Of Electronics</h1>
+
+        <p>
+            Discover Embedded Systems,
+            IoT, VLSI and Future Technologies.
+        </p>
+
+        <a href="#projects">Explore Projects</a>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About ElectroTech</h2>
+
+        <p>
+            ElectroTech is a platform for
+            exploring electronics, engineering
+            concepts and innovative projects.
+        </p>
+
+    </section>
+
+
+    <!-- Projects Section -->
+  
+<section id="projects">
+
+    <h2>Our Featured Projects</h2>
+
+    <div class="project-container">
+
+        <!-- Agriculture -->
+        <div class="project-card">
+            <h3>Smart Agriculture</h3>
+
+            <p>
+                Sensor-based agriculture monitoring system.
+            </p>
+
+            <button onclick="showDetails('agricultureInfo')">
+                View Details
+            </button>
+
+            <div id="agricultureInfo" class="project-info">
+                Smart Agriculture uses sensors to monitor
+                soil moisture and environmental conditions.
+            </div>
+        </div>
+
+        <!-- Home Automation -->
+        <div class="project-card">
+            <h3>Home Automation</h3>
+
+            <p>
+                Smart home control using embedded technology.
+            </p>
+
+            <button onclick="showDetails('automationInfo')">
+                View Details
+            </button>
+
+            <div id="automationInfo" class="project-info">
+                Home Automation allows users to control
+                electrical appliances using smart technology.
+            </div>
+        </div>
+
+        <!-- IoT Monitoring -->
+        <div class="project-card">
+            <h3>IoT Monitoring</h3>
+
+            <p>
+                Real-time monitoring using IoT technology.
+            </p>
+
+            <button onclick="showDetails('iotInfo')">
+                View Details
+            </button>
+
+            <div id="iotInfo" class="project-info">
+                IoT Monitoring collects sensor data
+                and displays information in real time.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Have a question about electronics?
+       Send us a message!</p>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="userName"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="userEmail"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            id="userMessage"
+            placeholder="Your Message"
+            required
+        ></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+    <p>electrotech@gmail.com</p>
+
+</section>
+
+
+
+<footer>
+    <h2>ElectroTech</h2>
+
+    <p>
+        Exploring Electronics.
+        Building Tomorrow.
+    </p>
+
+    <p>
+        Embedded Systems | IoT | VLSI
+    </p>
+
+    <p>
+        © 2026 ElectroTech.
+        All Rights Reserved.
+    </p>
+</footer>
+<script src="script.js"></script>
